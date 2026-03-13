@@ -7,7 +7,7 @@ Console.WriteLine("Day is: " + internationalPizzaDay23.Day);
 Console.WriteLine("Day of the week is: " + internationalPizzaDay23.DayOfWeek);
 var internationalPizzaDay24 = internationalPizzaDay23.AddYears(1);
 
-var rectangle1 = new Rectangle(5, 10);
+var rectangle1 = new Rectangle(5, 10); 
 var rectangle2 = new Rectangle(50, 100);
 
 Console.WriteLine(
